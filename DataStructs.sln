@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyLinkedListLib", "MyLinkedListLib\MyLinkedListLib.csproj", "{B749236C-5E73-49A3-8F5A-366B4A1B59ED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{F4EB3C92-E9D4-4302-9875-5C7FF49059D1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyStackLib", "MyStackLib\MyStackLib.csproj", "{12BB0C62-188F-4144-9B58-584D6CD664C0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyQueueLib", "MyQueueLib\MyQueueLib.csproj", "{1A90B978-54BE-41AC-B1DC-D23E3804CBE3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WPFQueueApp", "WpfApp1\WPFQueueApp.csproj", "{A7E0A7BC-0F04-4AC4-ACD0-A14E54F585CC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyPriorityQueueLib", "MyPriorityQueueLib - Copy\MyPriorityQueueLib.csproj", "{04D0BE01-313E-B6FB-1E53-AEFB14700E53}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B749236C-5E73-49A3-8F5A-366B4A1B59ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B749236C-5E73-49A3-8F5A-366B4A1B59ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B749236C-5E73-49A3-8F5A-366B4A1B59ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B749236C-5E73-49A3-8F5A-366B4A1B59ED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F4EB3C92-E9D4-4302-9875-5C7FF49059D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F4EB3C92-E9D4-4302-9875-5C7FF49059D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F4EB3C92-E9D4-4302-9875-5C7FF49059D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F4EB3C92-E9D4-4302-9875-5C7FF49059D1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{12BB0C62-188F-4144-9B58-584D6CD664C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12BB0C62-188F-4144-9B58-584D6CD664C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12BB0C62-188F-4144-9B58-584D6CD664C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12BB0C62-188F-4144-9B58-584D6CD664C0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1A90B978-54BE-41AC-B1DC-D23E3804CBE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A90B978-54BE-41AC-B1DC-D23E3804CBE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A90B978-54BE-41AC-B1DC-D23E3804CBE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A90B978-54BE-41AC-B1DC-D23E3804CBE3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A7E0A7BC-0F04-4AC4-ACD0-A14E54F585CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7E0A7BC-0F04-4AC4-ACD0-A14E54F585CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7E0A7BC-0F04-4AC4-ACD0-A14E54F585CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7E0A7BC-0F04-4AC4-ACD0-A14E54F585CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{04D0BE01-313E-B6FB-1E53-AEFB14700E53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04D0BE01-313E-B6FB-1E53-AEFB14700E53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04D0BE01-313E-B6FB-1E53-AEFB14700E53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04D0BE01-313E-B6FB-1E53-AEFB14700E53}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {02E2495E-5EA6-4346-A10E-650A9E81D89C}
+	EndGlobalSection
+EndGlobal
